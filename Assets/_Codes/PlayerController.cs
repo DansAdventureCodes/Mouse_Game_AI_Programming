@@ -16,7 +16,6 @@ public class PlayerController : MonoBehaviour
     AnimationHandler handler;
     public float GroundTimer;
 
-    //FlashingRed//Glow
     public SkinnedMeshRenderer _skin;
     public Color _flashColor;
     private Color _normalColor;
@@ -37,7 +36,8 @@ public class PlayerController : MonoBehaviour
         // Check if CharacterController is missing and log an error if it's not found
         if (controller == null)
         {
-            Debug.LogError("CharacterController not found on " + gameObject.name);
+            Debug.LogError(" CharacterController not found on " + gameObject.name);
+            Debug.Log("Hello");
         }
     }
 
