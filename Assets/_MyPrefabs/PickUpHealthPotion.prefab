@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6998749660654528701}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: PickUpHealthPotion
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 3113908271762040437}
   - component: {fileID: 8978941712800726638}
   - component: {fileID: 5719379643894379435}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Rays
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4888,7 +4888,7 @@ GameObject:
   - component: {fileID: 3121791929583126864}
   - component: {fileID: 7093150226486634380}
   - component: {fileID: 8750864783043929616}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Point Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5012,7 +5012,7 @@ GameObject:
   - component: {fileID: 6363248555454771399}
   - component: {fileID: 1539949266823548805}
   - component: {fileID: 6026437480521586254}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: HealthPotion
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5135,7 +5135,7 @@ GameObject:
   - component: {fileID: 8833237936465017504}
   - component: {fileID: 1646476553626570528}
   - component: {fileID: 7499569389676458104}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Lid
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5221,7 +5221,7 @@ GameObject:
   - component: {fileID: 7764538979522488360}
   - component: {fileID: 8003346105798866300}
   - component: {fileID: 5836284236990057032}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Small Stars
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10031,7 +10031,7 @@ GameObject:
   - component: {fileID: 8751712428656834952}
   - component: {fileID: 994621836260850403}
   - component: {fileID: 1090883278610516634}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: glow
   m_TagString: Untagged
   m_Icon: {fileID: 0}

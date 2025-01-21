@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Dan's project.sln"
+    "dotnet.defaultSolution": "Dans_project_unity.sln"
 }
