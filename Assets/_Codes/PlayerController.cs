@@ -36,8 +36,7 @@ public class PlayerController : MonoBehaviour
         // Check if CharacterController is missing and log an error if it's not found
         if (controller == null)
         {
-            Debug.LogError(" CharacterController not found on " + gameObject.name);
-            Debug.Log("Hello");
+            Debug.LogError("CharacterController not found on " + gameObject.name);
         }
     }
 
